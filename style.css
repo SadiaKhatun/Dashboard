@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ========= VARIABLES ========= */
+:root{
+    --clr-primary: #7380ec;
+    --clr-danger: #ff7782;
+    --clr-white: #ffffff;
+    --clr-light: rgba(132,139,200,0.18);
+    --clr-info-dark: #7d8da1;
+    --box-shadow: 0 0 15px rgba(0,0,0,0.05);
+}
+
+/* ========= RESET ========= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    background:#f6f6f9;
+}
+
+/* ========= LAYOUT ========= */
+.container{
+    display:flex;
+}
+
+/* ========= ASIDE ========= */
+aside{
+    width: 12rem;
+    height:100vh;
+    background:var(--clr-white);
+    box-shadow:var(--box-shadow);
+    position:fixed;        /* FIXED SIDEBAR */
+    left:0;
+    top:0;
+    display:flex;
+    flex-direction:column;
+}
+
+/* ========= SIDEBAR ========= */
+.sidebar{
+    display:flex;
+    flex-direction:column;
+    padding-top:1rem;
+    height:100%;
+}
+.logo{
+    color: var(--clr-primary);
+    font-size: 2rem;
+    text-align: center;
+    padding: 0;
+}
+/* MENU LINK */
+.sidebar a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px 20px;
+    color:var(--clr-info-dark);
+    transition:0.3s ease;
+    font-size:14px;
+}
+
+/* REMOVE H3 DEFAULT MARGIN */
+.sidebar a h3{
+    margin:0;
+    font-size:14px;
+    font-weight:500;
+}
+
+/* ICON STYLE */
+.sidebar a span{
+    font-size:20px;
+}
+
+/* HOVER */
+.sidebar a:hover{
+    background:var(--clr-light);
+    color:var(--clr-primary);
+    padding-left:26px; /* smooth slide */
+}
+
+/* ACTIVE */
+.sidebar a.active{
+    background:var(--clr-light);
+    border-left:4px solid var(--clr-primary);
+    color:var(--clr-primary);
+}
+
+/* MESSAGE COUNT */
+.msg_count{
+    margin-left:auto;
+    background:var(--clr-danger);
+    color:#fff;
+    padding:0px 8px;
+    font-size:10px;
+    border-radius:4px;
+}
+
+/* LOGOUT */
+.logout{
+    margin-top:auto;
+    color:var(--clr-danger);
+}
+
+/* ========= MAIN CONTENT ========= */
+main{
+    margin-left:14rem;   /* SAME WIDTH AS ASIDE */
+    padding:2rem;
+    width:100%;
+}
+
+/* ========= RESPONSIVE ========= */
+@media(max-width:768px){
+
+    aside{
+        width:12rem;
+    }
+
+    main{
+        margin-left:12rem;
+    }
+
+}
