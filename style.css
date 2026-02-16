@@ -292,3 +292,148 @@ main h1, main h2 {
     .insights { grid-template-columns: 1fr; }
     main { margin-left: 0; padding: 1rem; }
 }
+/* ===== Right Side ===== */
+.right {
+    margin-top: 1.4rem;
+    margin-right: 12px;
+}
+
+.right h2 {
+    color: var(--clr-dark);
+    margin-bottom: 1rem;
+}
+
+/* ===== Top ===== */
+.right .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right .top button {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+/* ===== Theme Toggle ===== */
+.right .theme-toggle {
+    background: var(--clr-white);
+    display: flex;
+    width: 4.5rem;
+    height: 1.8rem;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.right .theme-toggle span {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.right .theme-toggle span.active {
+    background: var(--clr-primary);
+    color: #fff;
+}
+
+/* ===== Profile ===== */
+.right .profile {
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.profile-photo img,
+.profile-pic img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* ===== Recent Updates ===== */
+.right .recent-updates {
+    margin-top: 2rem;
+}
+
+.right .recent-updates .updates {
+    background: var(--clr-white);
+    padding: 12px;
+    border-radius: 16px;
+    box-shadow: var(--box-shadow);
+    transition: 0.3s ease;
+}
+
+.right .recent-updates .updates:hover {
+    box-shadow: none;
+}
+
+.right .recent-updates .update {
+    display: grid;
+    grid-template-columns: 2.6rem auto;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* ===== Sales Analytics ===== */
+.right .sales-analytics {
+    margin-top: 1rem;
+}
+
+.right .sales-analytics .item {
+    background: var(--clr-white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px ;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+    transition: 0.3s ease;
+}
+
+.right .sales-analytics .item:hover {
+    box-shadow: none;
+}
+
+.right .sales-analytics .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--clr-primary);
+    color: #fff;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+}
+
+.right-text {
+    flex: 1;
+    margin-left: 0.5rem;
+}
+
+/* ===== Add Products ===== */
+.add-products div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    height: 60px;
+    border: 2px dashed var(--clr-primary);
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.add-products div:hover {
+    background: var(--clr-primary);
+    color: #fff;
+}
