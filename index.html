@@ -80,9 +80,120 @@
 
     <!-- ===== MAIN CONTENT ===== -->
     <main>
-        <h1>Welcome Back 👋</h1>
-        <p>Your dashboard content goes here.</p>
-    </main>
+    <h1>Welcome Back 👋</h1>
+
+    <!-- Date Picker -->
+    <div class="date">
+        <input type="date" class="date-input">
+    </div>
+
+    <!-- Insights Cards -->
+    <div class="insights">
+
+        <!-- Total Sales -->
+        <div class="sale card">
+            <span><i class="fa-solid fa-cart-shopping"></i></span>
+            <div class="middle">
+                <div class="left">
+                    <h3>Total Sales</h3>
+                    <h1>$250.30</h1>
+                </div>
+                <div class="progress">
+                    <svg>
+                        <circle r="30" cy="40" cx="40"></circle>
+                    </svg>
+                    <div class="number">80%</div>
+                </div>
+            </div>
+            <small>Last 24 hours</small>
+        </div>
+
+        <!-- Total Expenses -->
+        <div class="expenses card">
+            <span><i class="fa-solid fa-wallet"></i></span>
+            <div class="middle">
+                <div class="left">
+                    <h3>Total Expenses</h3>
+                    <h1>$150.00</h1>
+                </div>
+                <div class="progress">
+                    <svg>
+                        <circle r="30" cy="40" cx="40"></circle>
+                    </svg>
+                    <div class="number">60%</div>
+                </div>
+            </div>
+            <small>Last 24 hours</small>
+        </div>
+
+        <!-- Income -->
+        <div class="income card">
+            <span><i class="fa-solid fa-chart-line"></i></span>
+            <div class="middle">
+                <div class="left">
+                    <h3>Income</h3>
+                    <h1>$300.00</h1>
+                </div>
+                <div class="progress">
+                    <svg>
+                        <circle r="30" cy="40" cx="40"></circle>
+                    </svg>
+                    <div class="number">90%</div>
+                </div>
+            </div>
+            <small>Last 24 hours</small>
+        </div>
+
+    </div>
+
+    <!-- Recent Orders -->
+    <div class="recent-order">
+        <h2>Recent Orders</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Product Name</th>
+                    <th>Product Number</th>
+                    <th>Payments</th>
+                    <th>Status</th>
+                    <th>Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Mini USB</td>
+                    <td>456</td>
+                    <td>Due</td>
+                    <td class="warning">Pending</td>
+                    <td class="primary">Details</td>
+                </tr>
+                <tr>
+                    <td>Mini USB</td>
+                    <td>457</td>
+                    <td>Paid</td>
+                    <td class="success">Completed</td>
+                    <td class="primary">Details</td>
+                </tr>
+                <tr>
+                    <td>Mini USB</td>
+                    <td>458</td>
+                    <td>Due</td>
+                    <td class="warning">Pending</td>
+                    <td class="primary">Details</td>
+                </tr>
+                <tr>
+                    <td>Mini USB</td>
+                    <td>459</td>
+                    <td>Paid</td>
+                    <td class="success">Completed</td>
+                    <td class="primary">Details</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</main>
+
 
 </div>
 
